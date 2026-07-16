@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Joyeux anniversaire mon amour Jérémie NGANGA</title>
+
+<style>
+body{
+    margin:0;
+    background:linear-gradient(#ffdde1,#ee9ca7);
+    font-family:Georgia,serif;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+.container{
+    padding:30px;
+}
+
+img{
+    width:240px;
+    height:240px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid white;
+    box-shadow:0 0 20px red;
+}
+
+h1{
+    color:#8b0000;
+}
+
+.message{
+    background:rgba(255,255,255,0.85);
+    margin:20px auto;
+    padding:20px;
+    max-width:700px;
+    border-radius:20px;
+    font-size:18px;
+}
+
+.heart{
+    position:fixed;
+    top:-10%;
+    color:red;
+    animation:fall linear forwards;
+}
+
+@keyframes fall{
+    to{
+        top:110%;
+        transform:rotate(360deg);
+    }
+}
+
+audio{
+    margin:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎂 Joyeux anniversaire mon amour Jérémie NGANGA 🎂</h1>
+
+<img src="Jérémie.jpg" alt="Jérémie">
+
+<div class="message">
+
+<p>Mon amour Jérémie ❤️</p>
+
+<p>
+En ce jour spécial, je te souhaite un merveilleux anniversaire.
+Que Dieu te donne la santé, le bonheur, la réussite et beaucoup de bénédictions.
+</p>
+
+<p>
+Merci pour ton amour, ta présence et tous les moments précieux que nous partageons.
+</p>
+
+<p>
+Cette surprise vient de ton amour <b>Félicité</b>. ❤️
+</p>
+
+<p>
+Notre petit guerrier <b>Owen</b> et moi te souhaitons un joyeux anniversaire. 👶❤️
+</p>
+
+<p>
+<b>Je t'aime aujourd'hui, demain et pour toujours. 💕</b>
+</p>
+
+</div>
+
+
+<audio autoplay loop controls>
+<source src="VITAA_&_SLIMANE_-_Avant_toi_(Clip_Officiel)(128k).m4a" type="audio/mpeg">
+</audio>
+
+
+</div>
+
+
+<script>
+
+// Cœurs qui tombent
+setInterval(function(){
+
+let h=document.createElement("div");
+
+h.className="heart";
+h.textContent="❤️";
+
+h.style.left=Math.random()*100+"%";
+h.style.fontSize=(15+Math.random()*25)+"px";
+h.style.animationDuration=(3+Math.random()*4)+"s";
+
+document.body.appendChild(h);
+
+setTimeout(function(){
+h.remove();
+},7000);
+
+},300);
+
+
+// Défilement automatique
+setInterval(function(){
+window.scrollBy(0,1);
+},50);
+
+</script>
+
+
+</body>
+</html>
